@@ -6,6 +6,7 @@ import { WHATSAPP_DISPLAY, WHATSAPP_E164, WHATSAPP_URL } from '@/lib/contact.js'
 import Header from '@/components/Header.jsx';
 import Footer from '@/components/Footer.jsx';
 import ContactForm from '@/components/ContactForm.jsx';
+import { OFFICE_STREET, OFFICE_POSTAL_CODE } from '@/lib/company';
 
 function GridPattern({ opacity = 0.25 }) {
   return (
@@ -79,9 +80,9 @@ function ContactPage() {
             telephone: WHATSAPP_E164,
             address: {
               '@type': 'PostalAddress',
-              streetAddress: 'Ark@KB, 68 Kaki Bukit Ave 6, #04-19',
+              streetAddress: OFFICE_STREET,
               addressLocality: 'Singapore',
-              postalCode: '417896',
+              postalCode: OFFICE_POSTAL_CODE,
               addressCountry: 'SG',
             },
             contactPoint: {
@@ -157,7 +158,7 @@ function ContactPage() {
                   {[
                     { Icon: MessageCircle, label: 'WhatsApp', value: WHATSAPP_DISPLAY, href: WHATSAPP_URL, external: true },
                     { Icon: Mail, label: 'Email', value: 'business@fluxo.com.sg', href: 'mailto:business@fluxo.com.sg' },
-                    { Icon: MapPin, label: 'Office', value: 'Fluxo Pte. Ltd.\nArk@KB, 68 Kaki Bukit Ave 6, #04-19\nSingapore 417896' },
+                    { Icon: MapPin, label: 'Office', value: `Fluxo Pte. Ltd.\n${OFFICE_STREET}\nSingapore ${OFFICE_POSTAL_CODE}` },
                     { Icon: Clock, label: 'Response time', value: 'Within 24 hours on business days' },
                   ].map((item, i) => (
                     <motion.div

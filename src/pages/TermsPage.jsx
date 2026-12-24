@@ -3,8 +3,9 @@ import { Helmet } from 'react-helmet';
 import { Link } from 'react-router-dom';
 import Header from '@/components/Header.jsx';
 import Footer from '@/components/Footer.jsx';
+import { OFFICE_ADDRESS, REGISTERED_OFFICE } from '@/lib/company';
 
-const UPDATED = '25 September 2026';
+const UPDATED = '24 December 2026';
 const EMAIL = 'business@fluxo.com.sg';
 
 const linkClass = 'text-primary underline underline-offset-4';
@@ -192,7 +193,7 @@ function TermsPage() {
                 <a href={`mailto:${EMAIL}`} className={linkClass}>
                   {EMAIL}
                 </a>{' '}
-                or write to Fluxo Pte. Ltd., Ark@KB, 68 Kaki Bukit Ave 6, #04-19, Singapore 417896.
+                or write to Fluxo Pte. Ltd., {OFFICE_ADDRESS}. Registered office: {REGISTERED_OFFICE}.
               </P>
             </div>
           </article>
